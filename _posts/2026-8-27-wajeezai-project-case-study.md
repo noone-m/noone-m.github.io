@@ -73,7 +73,7 @@ The lecture environment makes speech recognition challenging, particularly due t
 
 A major challenge was the lack of publicly available data that matched our target environment. Most existing Arabic speech datasets do not adequately represent the combination of **Syrian dialect**, **university lectures**, **background noise**, and **Arabic–English code-switching** found in our recordings. In particular, technical lectures frequently contain English terms embedded naturally within Arabic sentences, making this a different setting from standard Arabic speech recognition benchmarks.
 
-Because of this, we decided to build our own domain-specific dataset. We collected approximately **20 hours of real university lecture audio** covering different lectures and recording conditions. We then manually transcribed the recordings, preserving the way technical terms were actually spoken rather than converting them into purely Arabic text.
+Because of this, we decided to build our own domain-specific dataset. We collected approximately **13 hours of real university lecture audio** covering different lectures and recording conditions. We then manually transcribed the recordings, preserving the way technical terms were actually spoken rather than converting them into purely Arabic text.
 
 <!-- Dataset collection / annotation images -->
 
